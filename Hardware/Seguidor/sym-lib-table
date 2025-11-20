@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "GerardoLib")(type "KiCad")(uri "${KIPRJMOD}/GerardoLib.kicad_sym")(options "")(descr ""))
+)
